@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080914">
+<title>Вход — PC Phone Monitor Plus</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="login-body">
+  <form class="login-card" method="post">
+    <div class="brand-icon big">▣</div>
+    <p class="eyebrow">REMOTE SYSTEM DASHBOARD</p>
+    <h1>PC MONITOR</h1>
+    <p class="muted">Введите PIN-код, который показан в окне программы на компьютере.</p>
+    <input name="pin" inputmode="numeric" autocomplete="one-time-code" placeholder="PIN-код" maxlength="12" required>
+    <button>Подключиться</button>
+    <p class="error">{{ error }}</p>
+  </form>
+</body>
+</html>
